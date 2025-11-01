@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabeer Hamza | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+      font-family: "Poppins", sans-serif;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.7);
+      min-height: 100vh;
+    }
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      transition: 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(255,255,255,0.3);
+    }
+    .card img {
+      height: 220px;
+      object-fit: cover;
+      cursor: pointer;
+    }
+    .btn-custom {
+      background: white;
+      color: black;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px white;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="container hero">
+      <h1 class="display-4 fw-bold mb-3">Welcome to My Portfolio</h1>
+      <p class="lead mb-5">I’m Kabeer Hamza — a passionate learner and web developer.</p>
+
+      <div class="row g-4 justify-content-center">
+        <!-- 🌐 Category 1: Web Development -->
+        <div class="col-md-4">
+          <div class="card text-white">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Web Development">
+            <div class="card-body">
+              <h5 class="card-title">Web Development</h5>
+              <p class="card-text">Check out my learning journey and development work.</p>
+              <a href="webdev.html" class="btn btn-custom btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🌐 Category 2: My Project -->
+        <div class="col-md-4">
+          <div class="card text-white">
+            <a href="https://picnicgames-iota.vercel.app/" target="_blank">
+              <img src="./games.jpg" alt="My Project">
+            </a>
+            <div class="card-body">
+              <h5 class="card-title">My Project</h5>
+              <p class="card-text">See my first real-world web app — Picnic Games!</p>
+              <a href="project.html" class="btn btn-custom btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🌐 Category 3: Portfolio -->
+        <div class="col-md-4">
+          <div class="card text-white">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80" alt="Portfolio">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio</h5>
+              <p class="card-text">A showcase of my creative and academic projects.</p>
+              <a href="portfolio.html" class="btn btn-custom btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
